@@ -1,0 +1,2514 @@
+{
+  "entities": {
+    "ageing potion": {
+      "name": "Ageing Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "newt spleens": {
+      "name": "Newt spleens",
+      "type": "Object",
+      "mentions": 1
+    },
+    "bananas": {
+      "name": "Bananas",
+      "type": "Object",
+      "mentions": 1
+    },
+    "amortentia": {
+      "name": "Amortentia",
+      "type": "Object",
+      "mentions": 1
+    },
+    "veritaserum": {
+      "name": "Veritaserum",
+      "type": "Object",
+      "mentions": 2
+    },
+    "babbling beverage": {
+      "name": "Babbling Beverage",
+      "type": "Object",
+      "mentions": 1
+    },
+    "valerian sprigs": {
+      "name": "Valerian sprigs",
+      "type": "Object",
+      "mentions": 2
+    },
+    "aconite": {
+      "name": "Aconite",
+      "type": "Object",
+      "mentions": 1
+    },
+    "dittany": {
+      "name": "Dittany",
+      "type": "Object",
+      "mentions": 1
+    },
+    "baruffio's brain elixir": {
+      "name": "Baruffio's Brain Elixir",
+      "type": "Object",
+      "mentions": 1
+    },
+    "leaping toadstools": {
+      "name": "Leaping Toadstools",
+      "type": "Object",
+      "mentions": 1
+    },
+    "frog brains": {
+      "name": "Frog Brains",
+      "type": "Object",
+      "mentions": 1
+    },
+    "runespoor eggs": {
+      "name": "Runespoor eggs",
+      "type": "Object",
+      "mentions": 1
+    },
+    "powdered dragon claw": {
+      "name": "Powdered dragon claw",
+      "type": "Object",
+      "mentions": 1
+    },
+    "befuddlement draught": {
+      "name": "Befuddlement Draught",
+      "type": "Object",
+      "mentions": 1
+    },
+    "scurvy grass": {
+      "name": "Scurvy grass",
+      "type": "Object",
+      "mentions": 2
+    },
+    "lovage": {
+      "name": "Lovage",
+      "type": "Object",
+      "mentions": 2
+    },
+    "sneezewort": {
+      "name": "Sneezewort",
+      "type": "Object",
+      "mentions": 1
+    },
+    "first love beguiling bubbles": {
+      "name": "First Love Beguiling Bubbles",
+      "type": "Object",
+      "mentions": 1
+    },
+    "fire protection potion": {
+      "name": "Fire Protection Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "bursting mushrooms": {
+      "name": "Bursting mushrooms",
+      "type": "Object",
+      "mentions": 1
+    },
+    "salamander blood": {
+      "name": "Salamander blood",
+      "type": "Object",
+      "mentions": 2
+    },
+    "wartcap powder": {
+      "name": "Wartcap powder",
+      "type": "Object",
+      "mentions": 1
+    },
+    "tolipan blemish blitzer": {
+      "name": "Tolipan Blemish Blitzer",
+      "type": "Object",
+      "mentions": 1
+    },
+    "dragon claw": {
+      "name": "Dragon claw",
+      "type": "Object",
+      "mentions": 1
+    },
+    "blood-replenishing potion": {
+      "name": "Blood-Replenishing Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "bruise removal paste": {
+      "name": "Bruise removal paste",
+      "type": "Object",
+      "mentions": 1
+    },
+    "bundimun secretion": {
+      "name": "Bundimun Secretion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "burn-healing paste": {
+      "name": "Burn-healing paste",
+      "type": "Object",
+      "mentions": 1
+    },
+    "calming draught": {
+      "name": "Calming Draught",
+      "type": "Object",
+      "mentions": 1
+    },
+    "caxambu style borborygmus potion": {
+      "name": "Caxambu Style Borborygmus Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "chelidonium miniscula": {
+      "name": "Chelidonium Miniscula",
+      "type": "Object",
+      "mentions": 1
+    },
+    "confusing concoction": {
+      "name": "Confusing Concoction",
+      "type": "Object",
+      "mentions": 1
+    },
+    "cough potion": {
+      "name": "Cough potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "cupid crystals": {
+      "name": "Cupid Crystals",
+      "type": "Object",
+      "mentions": 1
+    },
+    "cure for boils": {
+      "name": "Cure for Boils",
+      "type": "Object",
+      "mentions": 1
+    },
+    "death potion": {
+      "name": "Death potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "deflating draught": {
+      "name": "Deflating Draught",
+      "type": "Object",
+      "mentions": 1
+    },
+    "developing solution": {
+      "name": "Developing solution",
+      "type": "Object",
+      "mentions": 1
+    },
+    "doxycide": {
+      "name": "Doxycide",
+      "type": "Object",
+      "mentions": 1
+    },
+    "dr ubbly's oblivious unction": {
+      "name": "Dr Ubbly's Oblivious Unction",
+      "type": "Object",
+      "mentions": 1
+    },
+    "draught of living death": {
+      "name": "Draught of Living Death",
+      "type": "Object",
+      "mentions": 1
+    },
+    "draught of peace": {
+      "name": "Draught of Peace",
+      "type": "Object",
+      "mentions": 1
+    },
+    "potion for dreamless sleep": {
+      "name": "Potion for Dreamless Sleep",
+      "type": "Object",
+      "mentions": 1
+    },
+    "emerald potion": {
+      "name": "Emerald Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "elixir of life": {
+      "name": "Elixir of Life",
+      "type": "Object",
+      "mentions": 1
+    },
+    "elixir to induce euphoria": {
+      "name": "Elixir to Induce Euphoria",
+      "type": "Object",
+      "mentions": 1
+    },
+    "shrivelfig": {
+      "name": "Shrivelfig",
+      "type": "Object",
+      "mentions": 1
+    },
+    "porcupine quills": {
+      "name": "Porcupine quills",
+      "type": "Object",
+      "mentions": 1
+    },
+    "peppermint sprigs": {
+      "name": "Peppermint sprigs",
+      "type": "Object",
+      "mentions": 1
+    },
+    "sopophorous beans": {
+      "name": "Sopophorous beans",
+      "type": "Object",
+      "mentions": 1
+    },
+    "wormwood": {
+      "name": "Wormwood",
+      "type": "Object",
+      "mentions": 1
+    },
+    "everlasting elixirs": {
+      "name": "Everlasting Elixirs",
+      "type": "Object",
+      "mentions": 1
+    },
+    "essence of insanity": {
+      "name": "Essence of Insanity",
+      "type": "Object",
+      "mentions": 2
+    },
+    "fake protective potions": {
+      "name": "Fake protective potions",
+      "type": "Object",
+      "mentions": 1
+    },
+    "bubotuber pus": {
+      "name": "Bubotuber Pus",
+      "type": "Object",
+      "mentions": 1
+    },
+    "gravy": {
+      "name": "Gravy",
+      "type": "Object",
+      "mentions": 1
+    },
+    "felix felicis": {
+      "name": "Felix Felicis",
+      "type": "Object",
+      "mentions": 1
+    },
+    "ashwinder egg": {
+      "name": "Ashwinder egg",
+      "type": "Object",
+      "mentions": 1
+    },
+    "squill bulb": {
+      "name": "Squill bulb",
+      "type": "Object",
+      "mentions": 1
+    },
+    "murtlap tentacle": {
+      "name": "Murtlap tentacle",
+      "type": "Object",
+      "mentions": 1
+    },
+    "tincture of thyme": {
+      "name": "Tincture of thyme",
+      "type": "Object",
+      "mentions": 1
+    },
+    "occamy eggshell": {
+      "name": "Occamy eggshell",
+      "type": "Object",
+      "mentions": 1
+    },
+    "powdered common rue": {
+      "name": "Powdered common rue",
+      "type": "Object",
+      "mentions": 1
+    },
+    "fergus fungal budge": {
+      "name": "Fergus Fungal Budge",
+      "type": "Object",
+      "mentions": 1
+    },
+    "onion juice": {
+      "name": "Onion juice",
+      "type": "Object",
+      "mentions": 1
+    },
+    "jewelweed": {
+      "name": "Jewelweed",
+      "type": "Object",
+      "mentions": 1
+    },
+    "neem oil": {
+      "name": "Neem oil",
+      "type": "Object",
+      "mentions": 1
+    },
+    "flesh-eating slug repellent": {
+      "name": "Flesh-Eating Slug Repellent",
+      "type": "Object",
+      "mentions": 1
+    },
+    "forgetfulness potion": {
+      "name": "Forgetfulness Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "lethe river water": {
+      "name": "Lethe River Water",
+      "type": "Object",
+      "mentions": 1
+    },
+    "standard ingredient": {
+      "name": "Standard Ingredient",
+      "type": "Object",
+      "mentions": 3
+    },
+    "mistletoe berries": {
+      "name": "mistletoe berries",
+      "type": "Object",
+      "mentions": 1
+    },
+    "garrotting gas": {
+      "name": "Garrotting Gas",
+      "type": "Object",
+      "mentions": 1
+    },
+    "hair-raising potion": {
+      "name": "Hair-Raising Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "rat tails": {
+      "name": "Rat tails",
+      "type": "Object",
+      "mentions": 1
+    },
+    "billywig stings": {
+      "name": "Billywig stings",
+      "type": "Object",
+      "mentions": 2
+    },
+    "heartbreak teardrops": {
+      "name": "Heartbreak Teardrops",
+      "type": "Object",
+      "mentions": 1
+    },
+    "herbicide potion": {
+      "name": "Herbicide Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "hiccoughing solution": {
+      "name": "Hiccoughing Solution",
+      "type": "Object",
+      "mentions": 1
+    },
+    "flobberworm mucus": {
+      "name": "Flobberworm mucus",
+      "type": "Object",
+      "mentions": 2
+    },
+    "horklump juice": {
+      "name": "Horklump juice",
+      "type": "Object",
+      "mentions": 1
+    },
+    "lionfish spines": {
+      "name": "Lionfish spines",
+      "type": "Object",
+      "mentions": 1
+    },
+    "invigoration draught": {
+      "name": "Invigoration Draught",
+      "type": "Object",
+      "mentions": 1
+    },
+    "kissing concoction": {
+      "name": "Kissing Concoction",
+      "type": "Object",
+      "mentions": 1
+    },
+    "alihotsy leaves": {
+      "name": "Alihotsy leaves",
+      "type": "Object",
+      "mentions": 1
+    },
+    "dried billywig stings": {
+      "name": "Dried billywig stings",
+      "type": "Object",
+      "mentions": 1
+    },
+    "peppermint": {
+      "name": "Peppermint",
+      "type": "Object",
+      "mentions": 1
+    },
+    "stewed mandrake": {
+      "name": "Stewed Mandrake",
+      "type": "Object",
+      "mentions": 2
+    },
+    "infusion of wormwood": {
+      "name": "Infusion of Wormwood",
+      "type": "Object",
+      "mentions": 1
+    },
+    "honeywater": {
+      "name": "Honeywater",
+      "type": "Object",
+      "mentions": 1
+    },
+    "vervain": {
+      "name": "Vervain",
+      "type": "Object",
+      "mentions": 1
+    },
+    "laxative potion": {
+      "name": "Laxative Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "love potion antidote": {
+      "name": "Love Potion Antidote",
+      "type": "Object",
+      "mentions": 1
+    },
+    "wiggentree twigs": {
+      "name": "Wiggentree twigs",
+      "type": "Object",
+      "mentions": 1
+    },
+    "castor oil": {
+      "name": "Castor oil",
+      "type": "Object",
+      "mentions": 1
+    },
+    "extract of gurdyroot": {
+      "name": "Extract of Gurdyroot",
+      "type": "Object",
+      "mentions": 1
+    },
+    "agrimonia": {
+      "name": "Agrimonia",
+      "type": "Object",
+      "mentions": 1
+    },
+    "mandrake restorative draught": {
+      "name": "Mandrake Restorative Draught",
+      "type": "Object",
+      "mentions": 1
+    },
+    "mouth itching antidote": {
+      "name": "Mouth Itching Antidote",
+      "type": "Object",
+      "mentions": 1
+    },
+    "mrs skower's all-purpose magical mess remover": {
+      "name": "Mrs Skower's All-Purpose Magical Mess Remover",
+      "type": "Object",
+      "mentions": 1
+    },
+    "murtlap essence": {
+      "name": "Murtlap Essence",
+      "type": "Object",
+      "mentions": 1
+    },
+    "murtlap tentacles": {
+      "name": "Murtlap tentacles",
+      "type": "Object",
+      "mentions": 1
+    },
+    "pepperup potion": {
+      "name": "Pepperup Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "bicorn horn": {
+      "name": "Bicorn horn",
+      "type": "Object",
+      "mentions": 1
+    },
+    "mandrake root": {
+      "name": "Mandrake root",
+      "type": "Object",
+      "mentions": 1
+    },
+    "polyjuice potion": {
+      "name": "Polyjuice Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "lacewing flies": {
+      "name": "Lacewing flies",
+      "type": "Object",
+      "mentions": 1
+    },
+    "leeches": {
+      "name": "Leeches",
+      "type": "Object",
+      "mentions": 1
+    },
+    "powdered bicorn horn": {
+      "name": "Powdered bicorn horn",
+      "type": "Object",
+      "mentions": 1
+    },
+    "knotgrass": {
+      "name": "Knotgrass",
+      "type": "Object",
+      "mentions": 1
+    },
+    "fluxweed": {
+      "name": "Fluxweed",
+      "type": "Object",
+      "mentions": 1
+    },
+    "shredded boomslang skin": {
+      "name": "Shredded Boomslang skin",
+      "type": "Object",
+      "mentions": 1
+    },
+    "rat tonic": {
+      "name": "Rat tonic",
+      "type": "Object",
+      "mentions": 1
+    },
+    "regeneration potion": {
+      "name": "Regeneration potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "bone of the father": {
+      "name": "Bone of the father",
+      "type": "Object",
+      "mentions": 1
+    },
+    "flesh of a servant": {
+      "name": "Flesh of a servant",
+      "type": "Object",
+      "mentions": 1
+    },
+    "blood of a foe": {
+      "name": "Blood of a foe",
+      "type": "Object",
+      "mentions": 1
+    },
+    "rudimentary body potion": {
+      "name": "Rudimentary body potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "snake venom": {
+      "name": "Snake venom",
+      "type": "Object",
+      "mentions": 1
+    },
+    "unicorn blood": {
+      "name": "Unicorn blood",
+      "type": "Object",
+      "mentions": 1
+    },
+    "shrinking solution": {
+      "name": "Shrinking Solution",
+      "type": "Object",
+      "mentions": 1
+    },
+    "skele-gro": {
+      "name": "Skele-Gro",
+      "type": "Object",
+      "mentions": 1
+    },
+    "chinese chomping cabbage": {
+      "name": "Chinese Chomping Cabbage",
+      "type": "Object",
+      "mentions": 1
+    },
+    "puffer-fish": {
+      "name": "Puffer-fish",
+      "type": "Object",
+      "mentions": 1
+    },
+    "scarab beetles": {
+      "name": "Scarab beetles",
+      "type": "Object",
+      "mentions": 1
+    },
+    "sleekeazy's hair potion": {
+      "name": "Sleekeazy's Hair Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "gomas barbadensis": {
+      "name": "Gomas Barbadensis",
+      "type": "Object",
+      "mentions": 1
+    },
+    "asian dragon hair": {
+      "name": "Asian Dragon Hair",
+      "type": "Object",
+      "mentions": 1
+    },
+    "petroleum jelly": {
+      "name": "Petroleum Jelly",
+      "type": "Object",
+      "mentions": 1
+    },
+    "sleeping draught": {
+      "name": "Sleeping Draught",
+      "type": "Object",
+      "mentions": 1
+    },
+    "strengthening solution": {
+      "name": "Strengthening Solution",
+      "type": "Object",
+      "mentions": 1
+    },
+    "lavender": {
+      "name": "Lavender",
+      "type": "Object",
+      "mentions": 1
+    },
+    "valerian": {
+      "name": "Valerian",
+      "type": "Object",
+      "mentions": 1
+    },
+    "griffin claw": {
+      "name": "Griffin claw",
+      "type": "Object",
+      "mentions": 1
+    },
+    "swelling solution": {
+      "name": "Swelling Solution",
+      "type": "Object",
+      "mentions": 1
+    },
+    "ten-second pimple vanisher": {
+      "name": "Ten-Second Pimple Vanisher",
+      "type": "Object",
+      "mentions": 1
+    },
+    "thick golden potion": {
+      "name": "Thick golden potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "truth serum": {
+      "name": "Truth serum",
+      "type": "Object",
+      "mentions": 1
+    },
+    "jobberknoll feathers": {
+      "name": "Jobberknoll feathers",
+      "type": "Object",
+      "mentions": 1
+    },
+    "weedosoros": {
+      "name": "Weedosoros",
+      "type": "Object",
+      "mentions": 1
+    },
+    "wideye potion": {
+      "name": "Wideye Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "snake fangs": {
+      "name": "snake fangs",
+      "type": "Object",
+      "mentions": 1
+    },
+    "wolfsbane": {
+      "name": "Wolfsbane",
+      "type": "Object",
+      "mentions": 1
+    },
+    "wit-sharpening potion": {
+      "name": "Wit-Sharpening Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "wolfsbane potion": {
+      "name": "Wolfsbane Potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "wound-cleaning potion": {
+      "name": "Wound-cleaning potion",
+      "type": "Object",
+      "mentions": 1
+    },
+    "harry": {
+      "name": "HARRY",
+      "type": "Person",
+      "mentions": 17
+    },
+    "aunt petunia": {
+      "name": "AUNT PETUNIA",
+      "type": "Person",
+      "mentions": 3
+    },
+    "uncle vernon": {
+      "name": "UNCLE VERNON",
+      "type": "Person",
+      "mentions": 9
+    },
+    "aunt marge": {
+      "name": "AUNT MARGE",
+      "type": "Person",
+      "mentions": 9
+    },
+    "petunia": {
+      "name": "PETUNIA",
+      "type": "Person",
+      "mentions": 1
+    },
+    "stan shunpike": {
+      "name": "STAN SHUNPIKE",
+      "type": "Person",
+      "mentions": 7
+    },
+    "knight bus": {
+      "name": "Knight Bus",
+      "type": "Object",
+      "mentions": 1
+    },
+    "shrunken head": {
+      "name": "SHRUNKEN HEAD",
+      "type": "Object",
+      "mentions": 3
+    },
+    "leaky cauldron": {
+      "name": "Leaky Cauldron",
+      "type": "Place",
+      "mentions": 2
+    },
+    "ernie": {
+      "name": "Ernie",
+      "type": "Person",
+      "mentions": 3
+    },
+    "sirius black": {
+      "name": "Sirius Black",
+      "type": "Person",
+      "mentions": 2
+    },
+    "azkaban": {
+      "name": "Azkaban",
+      "type": "Place",
+      "mentions": 1
+    },
+    "you-know-who": {
+      "name": "You-Know-Who",
+      "type": "Person",
+      "mentions": 1
+    },
+    "knockturn alley": {
+      "name": "Knockturn Alley",
+      "type": "Place",
+      "mentions": 1
+    },
+    "tom": {
+      "name": "Tom",
+      "type": "Person",
+      "mentions": 2
+    },
+    "hedwig": {
+      "name": "Hedwig",
+      "type": "Object",
+      "mentions": 1
+    },
+    "fudge": {
+      "name": "Fudge",
+      "type": "Person",
+      "mentions": 1
+    }
+  },
+  "relationships": [
+    {
+      "source": "ageing potion",
+      "target": "newt spleens",
+      "type": "contains",
+      "chunk_id": 0
+    },
+    {
+      "source": "ageing potion",
+      "target": "bananas",
+      "type": "contains",
+      "chunk_id": 0
+    },
+    {
+      "source": "amortentia",
+      "target": "veritaserum",
+      "type": "counters",
+      "chunk_id": 0
+    },
+    {
+      "source": "babbling beverage",
+      "target": "valerian sprigs",
+      "type": "contains",
+      "chunk_id": 1
+    },
+    {
+      "source": "babbling beverage",
+      "target": "aconite",
+      "type": "contains",
+      "chunk_id": 1
+    },
+    {
+      "source": "babbling beverage",
+      "target": "dittany",
+      "type": "contains",
+      "chunk_id": 1
+    },
+    {
+      "source": "baruffio's brain elixir",
+      "target": "leaping toadstools",
+      "type": "contains",
+      "chunk_id": 1
+    },
+    {
+      "source": "baruffio's brain elixir",
+      "target": "frog brains",
+      "type": "contains",
+      "chunk_id": 1
+    },
+    {
+      "source": "baruffio's brain elixir",
+      "target": "runespoor eggs",
+      "type": "contains",
+      "chunk_id": 1
+    },
+    {
+      "source": "baruffio's brain elixir",
+      "target": "powdered dragon claw",
+      "type": "contains",
+      "chunk_id": 1
+    },
+    {
+      "source": "befuddlement draught",
+      "target": "scurvy grass",
+      "type": "contains",
+      "chunk_id": 1
+    },
+    {
+      "source": "befuddlement draught",
+      "target": "lovage",
+      "type": "contains",
+      "chunk_id": 1
+    },
+    {
+      "source": "befuddlement draught",
+      "target": "sneezewort",
+      "type": "contains",
+      "chunk_id": 1
+    },
+    {
+      "source": "fire protection potion",
+      "target": "bursting mushrooms",
+      "type": "contains",
+      "chunk_id": 2
+    },
+    {
+      "source": "fire protection potion",
+      "target": "salamander blood",
+      "type": "contains",
+      "chunk_id": 2
+    },
+    {
+      "source": "fire protection potion",
+      "target": "wartcap powder",
+      "type": "contains",
+      "chunk_id": 2
+    },
+    {
+      "source": "tolipan blemish blitzer",
+      "target": "dragon claw",
+      "type": "contains",
+      "chunk_id": 2
+    },
+    {
+      "source": "cure for boils",
+      "target": "boils",
+      "type": "removes",
+      "chunk_id": 5
+    },
+    {
+      "source": "death potion",
+      "target": "contact",
+      "type": "causes",
+      "chunk_id": 5
+    },
+    {
+      "source": "deflating draught",
+      "target": "target",
+      "type": "deflates",
+      "chunk_id": 5
+    },
+    {
+      "source": "developing solution",
+      "target": "photographs",
+      "type": "develops",
+      "chunk_id": 6
+    },
+    {
+      "source": "doxycide",
+      "target": "doxies",
+      "type": "stuns",
+      "chunk_id": 6
+    },
+    {
+      "source": "dr ubbly's oblivious unction",
+      "target": "wounds",
+      "type": "heals",
+      "chunk_id": 6
+    },
+    {
+      "source": "draught of living death",
+      "target": "slumber",
+      "type": "causes",
+      "chunk_id": 7
+    },
+    {
+      "source": "draught of peace",
+      "target": "anxiety",
+      "type": "relieves",
+      "chunk_id": 8
+    },
+    {
+      "source": "potion for dreamless sleep",
+      "target": "drowsiness",
+      "type": "induces",
+      "chunk_id": 8
+    },
+    {
+      "source": "emerald potion",
+      "target": "fear",
+      "type": "induces",
+      "chunk_id": 9
+    },
+    {
+      "source": "elixir of life",
+      "target": "immortality",
+      "type": "grants",
+      "chunk_id": 9
+    },
+    {
+      "source": "fake protective potions",
+      "target": "bubotuber pus",
+      "type": "contains",
+      "chunk_id": 11
+    },
+    {
+      "source": "fake protective potions",
+      "target": "gravy",
+      "type": "contains",
+      "chunk_id": 11
+    },
+    {
+      "source": "forgetfulness potion",
+      "target": "lethe river water",
+      "type": "contains",
+      "chunk_id": 13
+    },
+    {
+      "source": "forgetfulness potion",
+      "target": "valerian sprigs",
+      "type": "contains",
+      "chunk_id": 13
+    },
+    {
+      "source": "forgetfulness potion",
+      "target": "standard ingredient",
+      "type": "contains",
+      "chunk_id": 13
+    },
+    {
+      "source": "forgetfulness potion",
+      "target": "mistletoe berries",
+      "type": "contains",
+      "chunk_id": 13
+    },
+    {
+      "source": "hair-raising potion",
+      "target": "rat tails",
+      "type": "contains",
+      "chunk_id": 14
+    },
+    {
+      "source": "hair-raising potion",
+      "target": "porcupine quills",
+      "type": "contains",
+      "chunk_id": 14
+    },
+    {
+      "source": "hair-raising potion",
+      "target": "billywig stings",
+      "type": "contains",
+      "chunk_id": 14
+    },
+    {
+      "source": "herbicide potion",
+      "target": "flobberworm mucus",
+      "type": "contains",
+      "chunk_id": 15
+    },
+    {
+      "source": "herbicide potion",
+      "target": "horklump juice",
+      "type": "contains",
+      "chunk_id": 15
+    },
+    {
+      "source": "herbicide potion",
+      "target": "lionfish spines",
+      "type": "contains",
+      "chunk_id": 15
+    },
+    {
+      "source": "herbicide potion",
+      "target": "standard ingredient",
+      "type": "contains",
+      "chunk_id": 15
+    },
+    {
+      "source": "invigoration draught",
+      "target": "alihotsy leaves",
+      "type": "contains",
+      "chunk_id": 16
+    },
+    {
+      "source": "invigoration draught",
+      "target": "dried billywig stings",
+      "type": "contains",
+      "chunk_id": 16
+    },
+    {
+      "source": "invigoration draught",
+      "target": "peppermint",
+      "type": "contains",
+      "chunk_id": 16
+    },
+    {
+      "source": "invigoration draught",
+      "target": "stewed mandrake",
+      "type": "contains",
+      "chunk_id": 16
+    },
+    {
+      "source": "invigoration draught",
+      "target": "infusion of wormwood",
+      "type": "contains",
+      "chunk_id": 16
+    },
+    {
+      "source": "invigoration draught",
+      "target": "honeywater",
+      "type": "contains",
+      "chunk_id": 16
+    },
+    {
+      "source": "invigoration draught",
+      "target": "vervain",
+      "type": "contains",
+      "chunk_id": 16
+    },
+    {
+      "source": "invigoration draught",
+      "target": "scurvy grass",
+      "type": "contains",
+      "chunk_id": 16
+    },
+    {
+      "source": "invigoration draught",
+      "target": "lovage",
+      "type": "contains",
+      "chunk_id": 16
+    },
+    {
+      "source": "laxative potion",
+      "target": "agrimonia",
+      "type": "contains",
+      "chunk_id": 17
+    },
+    {
+      "source": "love potion antidote",
+      "target": "wiggentree twigs",
+      "type": "contains",
+      "chunk_id": 17
+    },
+    {
+      "source": "love potion antidote",
+      "target": "castor oil",
+      "type": "contains",
+      "chunk_id": 17
+    },
+    {
+      "source": "love potion antidote",
+      "target": "extract of gurdyroot",
+      "type": "contains",
+      "chunk_id": 17
+    },
+    {
+      "source": "mandrake restorative draught",
+      "target": "stewed mandrake",
+      "type": "contains",
+      "chunk_id": 18
+    },
+    {
+      "source": "murtlap essence",
+      "target": "murtlap tentacles",
+      "type": "contains",
+      "chunk_id": 18
+    },
+    {
+      "source": "pepperup potion",
+      "target": "bicorn horn",
+      "type": "contains",
+      "chunk_id": 19
+    },
+    {
+      "source": "pepperup potion",
+      "target": "mandrake root",
+      "type": "contains",
+      "chunk_id": 19
+    },
+    {
+      "source": "polyjuice potion",
+      "target": "lacewing flies",
+      "type": "contains",
+      "chunk_id": 20
+    },
+    {
+      "source": "polyjuice potion",
+      "target": "leeches",
+      "type": "contains",
+      "chunk_id": 20
+    },
+    {
+      "source": "polyjuice potion",
+      "target": "powdered bicorn horn",
+      "type": "contains",
+      "chunk_id": 20
+    },
+    {
+      "source": "polyjuice potion",
+      "target": "knotgrass",
+      "type": "contains",
+      "chunk_id": 20
+    },
+    {
+      "source": "polyjuice potion",
+      "target": "fluxweed",
+      "type": "contains",
+      "chunk_id": 20
+    },
+    {
+      "source": "polyjuice potion",
+      "target": "shredded boomslang skin",
+      "type": "contains",
+      "chunk_id": 20
+    },
+    {
+      "source": "rat tonic",
+      "target": "healing potion for rats",
+      "type": "has_effect",
+      "chunk_id": 22
+    },
+    {
+      "source": "regeneration potion",
+      "target": "bone of the father",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "regeneration potion",
+      "target": "flesh of a servant",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "regeneration potion",
+      "target": "blood of a foe",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "rudimentary body potion",
+      "target": "snake venom",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "rudimentary body potion",
+      "target": "unicorn blood",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "shrinking solution",
+      "target": "minced daisy roots",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "shrinking solution",
+      "target": "peeled shrivelfig",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "shrinking solution",
+      "target": "sliced caterpillars",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "shrinking solution",
+      "target": "one rat spleen",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "shrinking solution",
+      "target": "a dash of leech juice",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "shrinking solution",
+      "target": "a splash of cowbane",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "shrinking solution",
+      "target": "wormwood",
+      "type": "contains",
+      "chunk_id": 22
+    },
+    {
+      "source": "skele-gro",
+      "target": "chinese chomping cabbage",
+      "type": "contains",
+      "chunk_id": 24
+    },
+    {
+      "source": "skele-gro",
+      "target": "puffer-fish",
+      "type": "contains",
+      "chunk_id": 24
+    },
+    {
+      "source": "skele-gro",
+      "target": "scarab beetles",
+      "type": "contains",
+      "chunk_id": 24
+    },
+    {
+      "source": "sleekeazy's hair potion",
+      "target": "gomas barbadensis",
+      "type": "contains",
+      "chunk_id": 24
+    },
+    {
+      "source": "sleekeazy's hair potion",
+      "target": "asian dragon hair",
+      "type": "contains",
+      "chunk_id": 24
+    },
+    {
+      "source": "sleekeazy's hair potion",
+      "target": "petroleum jelly",
+      "type": "contains",
+      "chunk_id": 24
+    },
+    {
+      "source": "sleeping draught",
+      "target": "lavender",
+      "type": "contains",
+      "chunk_id": 25
+    },
+    {
+      "source": "sleeping draught",
+      "target": "standard ingredient",
+      "type": "contains",
+      "chunk_id": 25
+    },
+    {
+      "source": "sleeping draught",
+      "target": "flobberworm mucus",
+      "type": "contains",
+      "chunk_id": 25
+    },
+    {
+      "source": "sleeping draught",
+      "target": "valerian",
+      "type": "contains",
+      "chunk_id": 25
+    },
+    {
+      "source": "strengthening solution",
+      "target": "salamander blood",
+      "type": "contains",
+      "chunk_id": 25
+    },
+    {
+      "source": "strengthening solution",
+      "target": "griffin claw",
+      "type": "contains",
+      "chunk_id": 25
+    },
+    {
+      "source": "swelling solution",
+      "target": "puffer-fish eyes",
+      "type": "contains",
+      "chunk_id": 26
+    },
+    {
+      "source": "swelling solution",
+      "target": "dried nettle",
+      "type": "contains",
+      "chunk_id": 26
+    },
+    {
+      "source": "swelling solution",
+      "target": "bat spleens",
+      "type": "contains",
+      "chunk_id": 26
+    },
+    {
+      "source": "truth serum",
+      "target": "jobberknoll feathers",
+      "type": "contains",
+      "chunk_id": 26
+    },
+    {
+      "source": "wideye potion",
+      "target": "snake fangs",
+      "type": "contains",
+      "chunk_id": 27
+    },
+    {
+      "source": "wideye potion",
+      "target": "standard ingredient",
+      "type": "contains",
+      "chunk_id": 27
+    },
+    {
+      "source": "wideye potion",
+      "target": "billywig stings",
+      "type": "contains",
+      "chunk_id": 27
+    },
+    {
+      "source": "wideye potion",
+      "target": "wolfsbane",
+      "type": "contains",
+      "chunk_id": 27
+    },
+    {
+      "source": "wit-sharpening potion",
+      "target": "ground scarab beetles",
+      "type": "contains",
+      "chunk_id": 28
+    },
+    {
+      "source": "wit-sharpening potion",
+      "target": "cut ginger roots",
+      "type": "contains",
+      "chunk_id": 28
+    },
+    {
+      "source": "wit-sharpening potion",
+      "target": "armadillo bile",
+      "type": "contains",
+      "chunk_id": 28
+    },
+    {
+      "source": "wolfsbane potion",
+      "target": "wolfsbane",
+      "type": "contains",
+      "chunk_id": 28
+    },
+    {
+      "source": "harry",
+      "target": "aunt petunia",
+      "type": "speaks to",
+      "chunk_id": 30
+    },
+    {
+      "source": "harry",
+      "target": "uncle vernon",
+      "type": "speaks to",
+      "chunk_id": 30
+    },
+    {
+      "source": "harry",
+      "target": "uncle vernon",
+      "type": "speaks to",
+      "chunk_id": 31
+    },
+    {
+      "source": "uncle vernon",
+      "target": "harry",
+      "type": "speaks to",
+      "chunk_id": 31
+    },
+    {
+      "source": "aunt marge",
+      "target": "harry",
+      "type": "speaks to",
+      "chunk_id": 31
+    },
+    {
+      "source": "aunt marge",
+      "target": "harry",
+      "type": "speaks to",
+      "chunk_id": 32
+    },
+    {
+      "source": "uncle vernon",
+      "target": "aunt marge",
+      "type": "speaks to",
+      "chunk_id": 32
+    },
+    {
+      "source": "harry",
+      "target": "uncle vernon",
+      "type": "follows instruction from",
+      "chunk_id": 32
+    },
+    {
+      "source": "uncle vernon",
+      "target": "aunt marge",
+      "type": "speaks to",
+      "chunk_id": 33
+    },
+    {
+      "source": "aunt marge",
+      "target": "petunia",
+      "type": "speaks to",
+      "chunk_id": 33
+    },
+    {
+      "source": "aunt marge",
+      "target": "uncle vernon",
+      "type": "speaks to",
+      "chunk_id": 34
+    },
+    {
+      "source": "uncle vernon",
+      "target": "harry",
+      "type": "speaks about",
+      "chunk_id": 34
+    },
+    {
+      "source": "aunt marge",
+      "target": "harry",
+      "type": "speaks_to",
+      "chunk_id": 35
+    },
+    {
+      "source": "aunt marge",
+      "target": "aunt petunia",
+      "type": "inquires_about",
+      "chunk_id": 36
+    },
+    {
+      "source": "aunt marge",
+      "target": "harry",
+      "type": "accuses",
+      "chunk_id": 36
+    },
+    {
+      "source": "aunt marge",
+      "target": "uncle vernon",
+      "type": "commands",
+      "chunk_id": 37
+    },
+    {
+      "source": "aunt marge",
+      "target": "harry",
+      "type": "provokes",
+      "chunk_id": 38
+    },
+    {
+      "source": "uncle vernon",
+      "target": "aunt marge",
+      "type": "supports",
+      "chunk_id": 38
+    },
+    {
+      "source": "uncle vernon",
+      "target": "aunt marge",
+      "type": "pleads",
+      "chunk_id": 39
+    },
+    {
+      "source": "aunt petunia",
+      "target": "uncle vernon",
+      "type": "reacts_to",
+      "chunk_id": 39
+    },
+    {
+      "source": "harry",
+      "target": "uncle vernon",
+      "type": "conflict",
+      "chunk_id": 40
+    },
+    {
+      "source": "stan shunpike",
+      "target": "harry",
+      "type": "conductor",
+      "chunk_id": 41
+    },
+    {
+      "source": "stan shunpike",
+      "target": "knight bus",
+      "type": "operates",
+      "chunk_id": 41
+    },
+    {
+      "source": "stan shunpike",
+      "target": "harry",
+      "type": "interaction",
+      "chunk_id": 42
+    },
+    {
+      "source": "stan shunpike",
+      "target": "harry",
+      "type": "interaction",
+      "chunk_id": 43
+    },
+    {
+      "source": "shrunken head",
+      "target": "stan shunpike",
+      "type": "interaction",
+      "chunk_id": 43
+    },
+    {
+      "source": "harry",
+      "target": "leaky cauldron",
+      "type": "destination",
+      "chunk_id": 44
+    },
+    {
+      "source": "stan shunpike",
+      "target": "harry",
+      "type": "interaction",
+      "chunk_id": 44
+    },
+    {
+      "source": "shrunken head",
+      "target": "leaky cauldron",
+      "type": "reference",
+      "chunk_id": 44
+    },
+    {
+      "source": "stan shunpike",
+      "target": "sirius black",
+      "type": "identifies",
+      "chunk_id": 45
+    },
+    {
+      "source": "sirius black",
+      "target": "azkaban",
+      "type": "imprisoned_in",
+      "chunk_id": 46
+    },
+    {
+      "source": "sirius black",
+      "target": "you-know-who",
+      "type": "supporter_of",
+      "chunk_id": 46
+    },
+    {
+      "source": "tom",
+      "target": "harry",
+      "type": "addresses",
+      "chunk_id": 48
+    },
+    {
+      "source": "stan shunpike",
+      "target": "ernie",
+      "type": "commands",
+      "chunk_id": 48
+    },
+    {
+      "source": "fudge",
+      "target": "harry",
+      "type": "informs",
+      "chunk_id": 49
+    }
+  ],
+  "entity_to_chunks": {
+    "ageing potion": [
+      0
+    ],
+    "newt spleens": [
+      0
+    ],
+    "bananas": [
+      0
+    ],
+    "amortentia": [
+      0
+    ],
+    "veritaserum": [
+      0,
+      27
+    ],
+    "babbling beverage": [
+      1
+    ],
+    "valerian sprigs": [
+      1,
+      13
+    ],
+    "aconite": [
+      1
+    ],
+    "dittany": [
+      1
+    ],
+    "baruffio's brain elixir": [
+      1
+    ],
+    "leaping toadstools": [
+      1
+    ],
+    "frog brains": [
+      1
+    ],
+    "runespoor eggs": [
+      1
+    ],
+    "powdered dragon claw": [
+      1
+    ],
+    "befuddlement draught": [
+      1
+    ],
+    "scurvy grass": [
+      16,
+      1
+    ],
+    "lovage": [
+      16,
+      1
+    ],
+    "sneezewort": [
+      1
+    ],
+    "first love beguiling bubbles": [
+      2
+    ],
+    "fire protection potion": [
+      2
+    ],
+    "bursting mushrooms": [
+      2
+    ],
+    "salamander blood": [
+      25,
+      2
+    ],
+    "wartcap powder": [
+      2
+    ],
+    "tolipan blemish blitzer": [
+      2
+    ],
+    "dragon claw": [
+      2
+    ],
+    "blood-replenishing potion": [
+      3
+    ],
+    "bruise removal paste": [
+      3
+    ],
+    "bundimun secretion": [
+      3
+    ],
+    "burn-healing paste": [
+      3
+    ],
+    "calming draught": [
+      3
+    ],
+    "caxambu style borborygmus potion": [
+      4
+    ],
+    "chelidonium miniscula": [
+      4
+    ],
+    "confusing concoction": [
+      4
+    ],
+    "cough potion": [
+      4
+    ],
+    "cupid crystals": [
+      4
+    ],
+    "cure for boils": [
+      5
+    ],
+    "death potion": [
+      5
+    ],
+    "deflating draught": [
+      5
+    ],
+    "developing solution": [
+      6
+    ],
+    "doxycide": [
+      6
+    ],
+    "dr ubbly's oblivious unction": [
+      6
+    ],
+    "draught of living death": [
+      7
+    ],
+    "draught of peace": [
+      8
+    ],
+    "potion for dreamless sleep": [
+      8
+    ],
+    "emerald potion": [
+      9
+    ],
+    "elixir of life": [
+      9
+    ],
+    "elixir to induce euphoria": [
+      10
+    ],
+    "shrivelfig": [
+      10
+    ],
+    "porcupine quills": [
+      10
+    ],
+    "peppermint sprigs": [
+      10
+    ],
+    "sopophorous beans": [
+      10
+    ],
+    "wormwood": [
+      10
+    ],
+    "everlasting elixirs": [
+      10
+    ],
+    "essence of insanity": [
+      10,
+      11
+    ],
+    "fake protective potions": [
+      11
+    ],
+    "bubotuber pus": [
+      11
+    ],
+    "gravy": [
+      11
+    ],
+    "felix felicis": [
+      12
+    ],
+    "ashwinder egg": [
+      12
+    ],
+    "squill bulb": [
+      12
+    ],
+    "murtlap tentacle": [
+      12
+    ],
+    "tincture of thyme": [
+      12
+    ],
+    "occamy eggshell": [
+      12
+    ],
+    "powdered common rue": [
+      12
+    ],
+    "fergus fungal budge": [
+      13
+    ],
+    "onion juice": [
+      13
+    ],
+    "jewelweed": [
+      13
+    ],
+    "neem oil": [
+      13
+    ],
+    "flesh-eating slug repellent": [
+      13
+    ],
+    "forgetfulness potion": [
+      13
+    ],
+    "lethe river water": [
+      13
+    ],
+    "standard ingredient": [
+      25,
+      13,
+      15
+    ],
+    "mistletoe berries": [
+      13
+    ],
+    "garrotting gas": [
+      14
+    ],
+    "hair-raising potion": [
+      14
+    ],
+    "rat tails": [
+      14
+    ],
+    "billywig stings": [
+      27,
+      14
+    ],
+    "heartbreak teardrops": [
+      14
+    ],
+    "herbicide potion": [
+      15
+    ],
+    "hiccoughing solution": [
+      15
+    ],
+    "flobberworm mucus": [
+      25,
+      15
+    ],
+    "horklump juice": [
+      15
+    ],
+    "lionfish spines": [
+      15
+    ],
+    "invigoration draught": [
+      16
+    ],
+    "kissing concoction": [
+      16
+    ],
+    "alihotsy leaves": [
+      16
+    ],
+    "dried billywig stings": [
+      16
+    ],
+    "peppermint": [
+      16
+    ],
+    "stewed mandrake": [
+      16,
+      18
+    ],
+    "infusion of wormwood": [
+      16
+    ],
+    "honeywater": [
+      16
+    ],
+    "vervain": [
+      16
+    ],
+    "laxative potion": [
+      17
+    ],
+    "love potion antidote": [
+      17
+    ],
+    "wiggentree twigs": [
+      17
+    ],
+    "castor oil": [
+      17
+    ],
+    "extract of gurdyroot": [
+      17
+    ],
+    "agrimonia": [
+      17
+    ],
+    "mandrake restorative draught": [
+      18
+    ],
+    "mouth itching antidote": [
+      18
+    ],
+    "mrs skower's all-purpose magical mess remover": [
+      18
+    ],
+    "murtlap essence": [
+      18
+    ],
+    "murtlap tentacles": [
+      18
+    ],
+    "pepperup potion": [
+      19
+    ],
+    "bicorn horn": [
+      19
+    ],
+    "mandrake root": [
+      19
+    ],
+    "polyjuice potion": [
+      20
+    ],
+    "lacewing flies": [
+      20
+    ],
+    "leeches": [
+      20
+    ],
+    "powdered bicorn horn": [
+      20
+    ],
+    "knotgrass": [
+      20
+    ],
+    "fluxweed": [
+      20
+    ],
+    "shredded boomslang skin": [
+      20
+    ],
+    "rat tonic": [
+      22
+    ],
+    "regeneration potion": [
+      22
+    ],
+    "bone of the father": [
+      22
+    ],
+    "flesh of a servant": [
+      22
+    ],
+    "blood of a foe": [
+      22
+    ],
+    "rudimentary body potion": [
+      22
+    ],
+    "snake venom": [
+      22
+    ],
+    "unicorn blood": [
+      22
+    ],
+    "shrinking solution": [
+      22
+    ],
+    "skele-gro": [
+      24
+    ],
+    "chinese chomping cabbage": [
+      24
+    ],
+    "puffer-fish": [
+      24
+    ],
+    "scarab beetles": [
+      24
+    ],
+    "sleekeazy's hair potion": [
+      24
+    ],
+    "gomas barbadensis": [
+      24
+    ],
+    "asian dragon hair": [
+      24
+    ],
+    "petroleum jelly": [
+      24
+    ],
+    "sleeping draught": [
+      25
+    ],
+    "strengthening solution": [
+      25
+    ],
+    "lavender": [
+      25
+    ],
+    "valerian": [
+      25
+    ],
+    "griffin claw": [
+      25
+    ],
+    "swelling solution": [
+      26
+    ],
+    "ten-second pimple vanisher": [
+      26
+    ],
+    "thick golden potion": [
+      26
+    ],
+    "truth serum": [
+      26
+    ],
+    "jobberknoll feathers": [
+      26
+    ],
+    "weedosoros": [
+      27
+    ],
+    "wideye potion": [
+      27
+    ],
+    "snake fangs": [
+      27
+    ],
+    "wolfsbane": [
+      27
+    ],
+    "wit-sharpening potion": [
+      28
+    ],
+    "wolfsbane potion": [
+      28
+    ],
+    "wound-cleaning potion": [
+      29
+    ],
+    "harry": [
+      32,
+      34,
+      35,
+      36,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      30,
+      31
+    ],
+    "aunt petunia": [
+      36,
+      30,
+      39
+    ],
+    "uncle vernon": [
+      32,
+      33,
+      34,
+      37,
+      38,
+      39,
+      40,
+      30,
+      31
+    ],
+    "aunt marge": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      31
+    ],
+    "petunia": [
+      33
+    ],
+    "stan shunpike": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "knight bus": [
+      41
+    ],
+    "shrunken head": [
+      43,
+      44,
+      47
+    ],
+    "leaky cauldron": [
+      48,
+      44
+    ],
+    "ernie": [
+      48,
+      45,
+      47
+    ],
+    "sirius black": [
+      45,
+      46
+    ],
+    "azkaban": [
+      46
+    ],
+    "you-know-who": [
+      46
+    ],
+    "knockturn alley": [
+      48
+    ],
+    "tom": [
+      48,
+      49
+    ],
+    "hedwig": [
+      49
+    ],
+    "fudge": [
+      49
+    ]
+  },
+  "chunk_to_entities": {
+    "0": [
+      "bananas",
+      "ageing potion",
+      "newt spleens",
+      "amortentia",
+      "veritaserum"
+    ],
+    "1": [
+      "frog brains",
+      "valerian sprigs",
+      "powdered dragon claw",
+      "scurvy grass",
+      "leaping toadstools",
+      "baruffio's brain elixir",
+      "babbling beverage",
+      "runespoor eggs",
+      "sneezewort",
+      "aconite",
+      "befuddlement draught",
+      "dittany",
+      "lovage"
+    ],
+    "2": [
+      "fire protection potion",
+      "bursting mushrooms",
+      "dragon claw",
+      "salamander blood",
+      "first love beguiling bubbles",
+      "tolipan blemish blitzer",
+      "wartcap powder"
+    ],
+    "3": [
+      "blood-replenishing potion",
+      "burn-healing paste",
+      "bruise removal paste",
+      "bundimun secretion",
+      "calming draught"
+    ],
+    "4": [
+      "confusing concoction",
+      "cupid crystals",
+      "chelidonium miniscula",
+      "cough potion",
+      "caxambu style borborygmus potion"
+    ],
+    "5": [
+      "death potion",
+      "cure for boils",
+      "deflating draught"
+    ],
+    "6": [
+      "doxycide",
+      "developing solution",
+      "dr ubbly's oblivious unction"
+    ],
+    "7": [
+      "draught of living death"
+    ],
+    "8": [
+      "draught of peace",
+      "potion for dreamless sleep"
+    ],
+    "9": [
+      "elixir of life",
+      "emerald potion"
+    ],
+    "10": [
+      "essence of insanity",
+      "porcupine quills",
+      "peppermint sprigs",
+      "everlasting elixirs",
+      "elixir to induce euphoria",
+      "wormwood",
+      "shrivelfig",
+      "sopophorous beans"
+    ],
+    "11": [
+      "essence of insanity",
+      "fake protective potions",
+      "bubotuber pus",
+      "gravy"
+    ],
+    "12": [
+      "occamy eggshell",
+      "murtlap tentacle",
+      "tincture of thyme",
+      "squill bulb",
+      "powdered common rue",
+      "ashwinder egg",
+      "felix felicis"
+    ],
+    "13": [
+      "valerian sprigs",
+      "neem oil",
+      "jewelweed",
+      "flesh-eating slug repellent",
+      "forgetfulness potion",
+      "fergus fungal budge",
+      "onion juice",
+      "standard ingredient",
+      "mistletoe berries",
+      "lethe river water"
+    ],
+    "14": [
+      "garrotting gas",
+      "hair-raising potion",
+      "billywig stings",
+      "rat tails",
+      "heartbreak teardrops"
+    ],
+    "15": [
+      "flobberworm mucus",
+      "lionfish spines",
+      "herbicide potion",
+      "standard ingredient",
+      "horklump juice",
+      "hiccoughing solution"
+    ],
+    "16": [
+      "scurvy grass",
+      "honeywater",
+      "dried billywig stings",
+      "infusion of wormwood",
+      "vervain",
+      "invigoration draught",
+      "stewed mandrake",
+      "kissing concoction",
+      "alihotsy leaves",
+      "peppermint",
+      "lovage"
+    ],
+    "17": [
+      "extract of gurdyroot",
+      "love potion antidote",
+      "laxative potion",
+      "agrimonia",
+      "castor oil",
+      "wiggentree twigs"
+    ],
+    "18": [
+      "murtlap essence",
+      "mouth itching antidote",
+      "murtlap tentacles",
+      "stewed mandrake",
+      "mandrake restorative draught",
+      "mrs skower's all-purpose magical mess remover"
+    ],
+    "19": [
+      "pepperup potion",
+      "bicorn horn",
+      "mandrake root"
+    ],
+    "20": [
+      "shredded boomslang skin",
+      "fluxweed",
+      "polyjuice potion",
+      "lacewing flies",
+      "powdered bicorn horn",
+      "leeches",
+      "knotgrass"
+    ],
+    "22": [
+      "snake venom",
+      "shrinking solution",
+      "regeneration potion",
+      "unicorn blood",
+      "flesh of a servant",
+      "rat tonic",
+      "rudimentary body potion",
+      "blood of a foe",
+      "bone of the father"
+    ],
+    "24": [
+      "asian dragon hair",
+      "gomas barbadensis",
+      "petroleum jelly",
+      "skele-gro",
+      "scarab beetles",
+      "chinese chomping cabbage",
+      "sleekeazy's hair potion",
+      "puffer-fish"
+    ],
+    "25": [
+      "lavender",
+      "sleeping draught",
+      "strengthening solution",
+      "flobberworm mucus",
+      "salamander blood",
+      "valerian",
+      "standard ingredient",
+      "griffin claw"
+    ],
+    "26": [
+      "truth serum",
+      "jobberknoll feathers",
+      "thick golden potion",
+      "ten-second pimple vanisher",
+      "swelling solution"
+    ],
+    "27": [
+      "weedosoros",
+      "wolfsbane",
+      "billywig stings",
+      "wideye potion",
+      "veritaserum",
+      "snake fangs"
+    ],
+    "28": [
+      "wit-sharpening potion",
+      "wolfsbane potion"
+    ],
+    "29": [
+      "wound-cleaning potion"
+    ],
+    "30": [
+      "uncle vernon",
+      "aunt petunia",
+      "harry"
+    ],
+    "31": [
+      "aunt marge",
+      "uncle vernon",
+      "harry"
+    ],
+    "32": [
+      "aunt marge",
+      "uncle vernon",
+      "harry"
+    ],
+    "33": [
+      "aunt marge",
+      "petunia",
+      "uncle vernon"
+    ],
+    "34": [
+      "aunt marge",
+      "harry",
+      "uncle vernon"
+    ],
+    "35": [
+      "aunt marge",
+      "harry"
+    ],
+    "36": [
+      "aunt marge",
+      "aunt petunia",
+      "harry"
+    ],
+    "37": [
+      "aunt marge",
+      "uncle vernon"
+    ],
+    "38": [
+      "aunt marge",
+      "uncle vernon",
+      "harry"
+    ],
+    "39": [
+      "aunt marge",
+      "aunt petunia",
+      "uncle vernon"
+    ],
+    "40": [
+      "uncle vernon",
+      "harry"
+    ],
+    "41": [
+      "harry",
+      "knight bus",
+      "stan shunpike"
+    ],
+    "42": [
+      "harry",
+      "stan shunpike"
+    ],
+    "43": [
+      "shrunken head",
+      "harry",
+      "stan shunpike"
+    ],
+    "44": [
+      "leaky cauldron",
+      "shrunken head",
+      "harry",
+      "stan shunpike"
+    ],
+    "45": [
+      "sirius black",
+      "ernie",
+      "harry",
+      "stan shunpike"
+    ],
+    "46": [
+      "sirius black",
+      "you-know-who",
+      "stan shunpike",
+      "azkaban",
+      "harry"
+    ],
+    "47": [
+      "shrunken head",
+      "ernie",
+      "stan shunpike",
+      "harry"
+    ],
+    "48": [
+      "leaky cauldron",
+      "ernie",
+      "tom",
+      "harry",
+      "knockturn alley"
+    ],
+    "49": [
+      "hedwig",
+      "fudge",
+      "tom",
+      "harry"
+    ]
+  }
+}
